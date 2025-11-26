@@ -1,0 +1,12 @@
+## AppMovil
+    1.- npm install
+    2.- npx expo start
+
+## AppWeb
+    1.- npm install
+    2.- npm run dev
+
+## Backend
+    1.- Iniciar
+        ## PowerShell:   .\mvnw spring-boot:run
+        ## GitBash:      ./mvnw spring-boot:run
