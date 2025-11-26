@@ -1,6 +1,7 @@
 ## AppMovil
     1.- npm install
     2.- npx expo start
+    (Cambiar IP al correr)
 
 ## AppWeb
     1.- npm install

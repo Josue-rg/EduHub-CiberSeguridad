@@ -1,0 +1,986 @@
+/*En genera abarca todas las interfaces de este css*/
+.CursoMain {
+  width: 100%;
+  height: 100%;
+}
+
+.Medio {
+  width: auto;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.cajaIMG {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.section {
+  width: 100%;
+  background-color: #180a2e;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.CursoIMG {
+  width: 200px;
+  height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.textoCursoCaja {
+  color: white;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 16px;
+  padding: 0 10px;
+  margin-bottom: 10px;
+}
+
+.CursoIMG:hover {
+  background-color: #54345a;
+}
+
+/*CrearCourses----------------------------------------------------*/
+.error-message {
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #fee;
+  color: #c00;
+  border-radius: 4px;
+  border: 1px solid #fcc;
+}
+.success-message {
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #fee;
+  color: #c00;
+  border-radius: 4px;
+  border: 1px solid #fcc;
+}
+
+.btn-agregar-pregunta {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.botones-navegacion {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.textoCrearCurs {
+  text-align: center;
+  width: 100%;
+  align-content: center;
+}
+
+.formulario-curso,
+.formulario-capitulo {
+  padding: 20px;
+  width: 95%;
+}
+
+.formulario-header,
+.formulario-fechas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.formulario-fechas {
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.campo-formulario {
+  margin-bottom: 15px;
+}
+
+.campo-formulario label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: black;
+}
+
+.input-campo {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  background-color: white;
+  color: black;
+  font-size: 14px;
+  border: 1px solid;
+  border-radius: 15px;
+}
+
+.upload-area {
+  height: 160px;
+  border: 1px solid #1a73e8;
+  border-radius: 5px;
+  background-color: #f0f8ff;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.upload-text {
+  font-size: 14px;
+  color: #555;
+}
+
+.upload-separator {
+  font-size: 14px;
+  color: #555;
+}
+
+.upload-button {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.upload-button:hover {
+  background-color: #1557b0;
+}
+
+.btncancelar {
+  background-color: #65739f;
+  padding: 12px 40px;
+  font-weight: 600;
+  font-size: 16px;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.btncontinuar {
+  background-color: #180a2e;
+  padding: 12px 40px;
+  font-weight: 600;
+  font-size: 16px;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+
+.buttons-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.input-campo:focus,
+.input-textarea:focus {
+  outline: none;
+}
+
+.input-textarea {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  resize: none;
+  font-size: 14px;
+  color: black;
+  background-color: white;
+  border: 1px solid;
+  border-radius: 15px;
+}
+
+.zona-upload {
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+  background-color: #f0f9ff;
+  cursor: pointer;
+}
+
+.zona-upload:hover {
+  border-color: #4a6cf7;
+  background-color: #e6f0fd;
+}
+
+.icon-upload {
+  margin-bottom: 15px;
+  color: #4a6cf7;
+}
+
+.texto-upload {
+  color: #4b5563;
+}
+
+.btn-elegir-archivo {
+  background-color: #4a6cf7;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-elegir-archivo:hover {
+  background-color: #3a57d5;
+}
+
+.botones-accion,
+.botones-navegacion {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.nombre-capitulo {
+  margin-bottom: 20px;
+}
+.seccion-preguntas {
+  margin-top: 10px;
+}
+
+.seccion-preguntas h4 {
+  margin-bottom: 15px;
+  color: #4a5568;
+  font-weight: 600;
+}
+
+.form-control {
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.file-upload-button {
+  background-color: #180a2e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.pregunta-item {
+  background-color: #f9fafb;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #eaeaea;
+}
+
+.respuestas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-agregar-pregunta {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #4a6cf7;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 5px 0;
+  margin-top: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.icono-plus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background-color: #4a6cf7;
+  color: white;
+  border-radius: 50%;
+  margin-left: 8px;
+  font-size: 16px;
+}
+
+.botones-navegacion {
+  justify-content: space-between;
+}
+
+.btn-cancelar,
+.btn-finalizar {
+  padding: 12px 40px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cancelar {
+  background-color: #65739f;
+  color: white;
+}
+
+.btn-cancelar:hover {
+  background-color: #1f1649;
+}
+
+.btn-finalizar {
+  background-color: #180a2e;
+  color: white;
+}
+
+.btn-finalizar:hover {
+  background-color: #374151;
+}
+
+/*MyCourses----------------------------------------------------*/
+.Superior {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  border: solid;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+.BtnSuperior {
+  height: 40px;
+  padding: 10px 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.BtnSuperior.active {
+  background-color: #180a2e91;
+  color: white;
+  font-weight: bold;
+}
+
+.textoCrear {
+  color: black;
+}
+
+.respuesta-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/*MyParticipantes----------------------------------------------*/
+
+.Superior2 {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  border: solid;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.GraficaCurso {
+  margin-top: 50px;
+}
+
+/*----------------------------------------Las vista del curso------------------------------------------------*/
+.modalVista {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalVistacontent {
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: auto;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.PortadaVistaIMg {
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hrVista {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid #eee;
+}
+
+.PerfilVistaimage {
+  width: 60px; /* Reducir el tamaño de la foto */
+  height: 60px; /* Reducir el tamaño de la foto */
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-right: 15px; /* Añadir margen a la derecha */
+}
+
+.modalVistaheader {
+  display: flex;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.courseVistainfo {
+  width: 250px;
+  height: 200px;
+}
+
+.courseVistainfo h2 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.courseVistainfo p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.ratingVistainfo {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.ratingVistainfoAdmin {
+  display: flex;
+  font-size: larger;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.nombreinstructorStilo {
+}
+
+.instructor-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.instructor-info h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.instructor-info p {
+  margin: 0 0 0 10px; /* Margen a la izquierda del texto */
+  font-size: 14px;
+  color: #666;
+}
+
+.Comentariosvista {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: -20px;
+}
+
+.Comentariosvista h4 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.Comentariosvista div {
+  margin-bottom: 5px;
+}
+
+.Comentariosvista p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.CerrarInstructor {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.btnxCerrarModalPublicado {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btnXModalPublicado {
+  width: 40%;
+  font-size: 16px;
+  padding: 12px 15px;
+  background-color: #180a2e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btnXModalPublicado:hover {
+  background-color: #2a1a4a;
+}
+
+/*MyCourses----------------------------------------------------*/
+.Medio {
+  display: flex;
+  flex-wrap: wrap; /* Permite que los elementos se ajusten en varias filas */
+  justify-content: center; /* Centra los elementos horizontalmente */
+  align-items: center; /* Centra los elementos verticalmente */
+  gap: 20px; /* Espacio entre los elementos */
+  width: 100%;
+}
+
+.Superior {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  border: solid;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+.BtnSuperior {
+  height: 40px;
+  padding: 10px 20px;
+  background-color: #180a2e;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.cajaIMG {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  width: 100%;
+  max-width: 300px; /* Limita el tamaño máximo de cada caja */
+}
+
+.cajaIMG:hover {
+  transform: scale(1.05);
+}
+
+.section {
+  width: 100%;
+  height: auto;
+  justify-items: center;
+  background-color: #180a2e;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+.CursoIMG {
+  width: 200px;
+  height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.textoCursoCaja {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 10px;
+  margin-bottom: 0;
+
+  .BtnSuperior:hover,
+  .CursoIMG:hover {
+    background-color: #54345a;
+  }
+
+  /*MyParticipantes----------------------------------------------*/
+
+  .Superior2 {
+    display: flex;
+    width: 100%;
+    height: 50px;
+    border: solid;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .GraficaCurso {
+    margin-top: 50px;
+  }
+
+  /*----------------------------------------Las vista del curso------------------------------------------------*/
+  .modalVista {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .modalVistacontent {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+    max-width: 600px;
+    position: relative;
+  }
+
+  .PortadaVistaIMg {
+    width: 80%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+
+  .hrVista {
+    margin-top: 50px;
+    margin-bottom: 25px;
+  }
+
+  .PerfilVistaimage {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+
+  .modalVistaheader {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+
+  .ratingVistainfo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .courseVistainfo,
+  .ratingVistainfo {
+    width: 100%;
+  }
+
+  .courseVistainfo h3,
+  .ratingVistainfo h3 {
+    margin: 0 0 10px 0;
+  }
+
+  .btnxCerrarModalPublicado {
+    display: flex;
+    width: auto;
+    justify-content: space-between;
+  }
+}
+
+/* Ajustar contenido imagen y boton cambiar foto*/
+.imgfoto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilos para el componente de búsqueda y filtrado */
+.search-filter-container {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.search-filter-elements {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-input {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 200px;
+  height: 40px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.search-input:focus {
+  border-color: #74659f;
+}
+
+.category-select {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: white;
+  color: black;
+  outline: none;
+  transition: border-color 0.3s;
+  cursor: pointer;
+}
+
+.category-select:focus {
+  border-color: #74659f;
+}
+
+.select-curso {
+  background-color: white;
+  color: black;
+  border-radius: 5px;
+  font-size: 16px;
+  width: auto;
+  height: 30px;
+}
+
+/* Estilos para cuando no hay resultados */
+.no-results {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-style: italic;
+}
+
+/* Estilos para el comprobante de pago */
+.receipt-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+.receipt-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  padding: 30px;
+}
+
+.receipt-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.receipt-header h1 {
+  color: #180a2e;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.receipt-id {
+  color: #666;
+  font-size: 14px;
+}
+
+.receipt-divider {
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 20px 0;
+}
+
+.receipt-section {
+  margin-bottom: 20px;
+}
+
+.receipt-section h2 {
+  color: #180a2e;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.course-title {
+  font-size: 18px;
+  color: #333;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.detail-label {
+  color: #666;
+  font-size: 16px;
+}
+
+.detail-value {
+  font-weight: 500;
+  color: #333;
+  font-size: 16px;
+}
+
+.receipt-footer {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.receipt-footer p {
+  color: #666;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.receipt-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.download-button,
+.back-button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.download-button {
+  background-color: #aa39ad;
+  color: white;
+  border: none;
+}
+
+.back-button {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.download-button:hover {
+  background-color: #8a2a8d;
+}
+
+.back-button:hover {
+  background-color: #e0e0e0;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border-left-color: #aa39ad;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.error-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.retry-button {
+  background-color: #aa39ad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.retry-button:hover {
+  background-color: #8a2a8d;
+}

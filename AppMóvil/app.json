@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "MiIntegradora",
+    "slug": "MiIntegradora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/eduhub.jpeg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/eduhub.jpeg",
+      "resizeMode": "contain",
+      "backgroundColor": "#5f4172"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#604274"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": ["expo-font"]
+  }
+}

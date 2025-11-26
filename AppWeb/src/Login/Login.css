@@ -1,0 +1,460 @@
+/* Asegurando que el modal-overlay no sea sobrescrito por index.css */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    overflow:visible; 
+    padding: 40px 16px; 
+    z-index: 1000;
+  }
+
+.input-label{
+  color: black;
+  display: flex;
+}
+
+.form-regis{
+  width: 90%;
+}
+
+/*--------------------------------Alerta-------------------------------------*/
+.alert-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+
+.alert-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.alert-close-btn {
+  margin-top: 10px;
+  background: #ff4747;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.alert-close-btn:hover {
+  background: #d43f3f;
+}
+
+
+/*---------------------------------ModalLogin------------------------------*/
+/* Uso de especificidad aumentada para evitar conflictos con index.css */
+.modal-overlay .modal-content-login {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 800px;
+  height: auto;
+  max-height: 90vh;
+  text-align: center;
+  border: solid 1px #e2e2e2;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+/* Contenedor de la imagen */
+.modal-overlay .modal-content-login > div:first-child {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #604274; /* Fondo morado similar al de la imagen */
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.modal-overlay .imgEduhub {  
+  object-fit: contain;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+}
+
+.modal-overlay .ContenidoLogin {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.modal-overlay .IniciarSesion {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Botón de cierre mejorado */
+.modal-overlay .btnx {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background-color: transparent;
+  border: none;
+  color: #333;
+  font-size: 24px;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+  z-index: 10;
+}
+
+.modal-overlay .btnx:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.modal-overlay .iniciarsesionModalLogin {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.modal-overlay .parrafosmodalgmail {
+  text-align: left;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.modal-overlay .ingresar {
+  padding: 12px;
+  width: 100%;
+  height: 45px;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  color: #333;
+  font-size: 1rem;
+}
+
+.modal-overlay .ingresar:focus {
+  outline: none;
+  border-color: #65739F;
+  box-shadow: 0 0 0 2px rgba(101, 115, 159, 0.2);
+}
+
+.modal-overlay .btnIniciarSesion {
+  width: 100%;
+  height: 45px;
+  border: none;
+  background-color: #180A2E;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.modal-overlay .btnIniciarSesion:hover {
+  background-color: #240D3A;
+}
+
+.modal-overlay .contraseñaolvidada {
+  font-size: 0.95rem;
+  color: #3366cc;
+  background-color: transparent;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  transition: color 0.2s;
+  text-decoration: underline;
+}
+
+.modal-overlay .contraseñaolvidada:hover {
+  color: #1a3c80;
+}
+
+.modal-overlay .registrarse {
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: transparent;
+  border: none;
+  color: #3366cc;
+  cursor: pointer;
+  transition: color 0.2s;
+  margin-top: 5px;
+  padding: 5px 10px;
+  text-decoration: underline;
+}
+
+.modal-overlay .registrarse:hover {
+  color: #1a3c80;
+}
+
+
+/*---------------------------------ModalRegister------------------------------*/
+.modal-overlay .modal-content-register::-webkit-scrollbar {
+  width: 2px;
+  height: 6px;
+}
+
+.modal-overlay .modal-content-register::-webkit-scrollbar-thumb {
+  background: #c0c0c0;
+  border-radius: 3px;
+}
+
+.modal-overlay .modal-content-register::-webkit-scrollbar-track {
+  background: #f5f5f5;
+  border-radius: 3px;
+}
+
+.modal-overlay .modal-content-register {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  /* Elimina el max-height para evitar el scroll interno */
+   max-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible; /* Permite que crezca si es necesario */
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+
+.modal-overlay .fromr {
+  background-color: white;
+  border-radius: 15px;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  padding: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-overlay .CrearCuenta {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.modal-overlay .iniciarsesionModalRegistrar {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  color: #333;
+}
+
+.modal-overlay .ingresarRegistrar {
+  margin: 10px 0;
+  padding: 10px;
+  color: #333;
+  border: 1px solid #e0e0e0;
+  width: 100%;
+  height: 30px;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  font-size: 0.95rem;
+}
+
+.modal-overlay .ingresarRegistrar:focus {
+  outline: none;
+  border-color: #65739F;
+  box-shadow: 0 0 0 2px rgba(101, 115, 159, 0.2);
+}
+
+.modal-overlay .btnRegistarse, 
+.modal-overlay .btnCerrar {
+  width: 100%;
+  height: 42px;
+  background-color: #65739F; 
+  margin-top: 15px;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  color: white;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.modal-overlay .btnRegistarse:hover {
+  background-color: #526086;
+}
+
+.modal-overlay .btnCerrar {
+  background-color: #180A2E;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.modal-overlay .btnCerrar:hover {
+  background-color: #240D3A;
+}
+
+/*--------------------------------- Media Queries ModalLogin ---------------------------------*/
+@media screen and (max-width: 768px) {
+  .modal-overlay .modal-content-login {
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+    width: 95%;
+    max-width: 400px;
+  }
+
+  .modal-overlay .modal-content-login > div:first-child {
+    border-radius: 14px 14px 0 0;
+    height: 220px;
+    min-height: 220px;
+  }
+
+  .modal-overlay .ContenidoLogin {
+    padding: 20px 15px;
+  }
+
+  .modal-overlay .iniciarsesionModalLogin {
+    font-size: 1.6rem;
+    margin-top: 0.5rem;
+  }
+
+  .modal-overlay .ingresar {
+    height: 42px;
+  }
+
+  .modal-overlay .btnIniciarSesion {
+    margin: 1.2rem 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .modal-overlay .modal-content-login {
+    width: 92%;
+  }
+
+  .modal-overlay .modal-content-login > div:first-child {
+    height: 180px;
+    min-height: 180px;
+  }
+
+  .modal-overlay .iniciarsesionModalLogin {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .modal-overlay .parrafosmodalgmail {
+    margin-top: 0.8rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .modal-overlay .ingresar {
+    height: 40px;
+    padding: 10px;
+  }
+
+  .modal-overlay .btnIniciarSesion {
+    height: 42px;
+    margin: 1rem 0;
+  }
+}
+
+/* ================== Media Modal Register ================== */
+@media screen and (max-width: 768px) {
+  .modal-overlay .modal-content-register {
+    width: 95%;
+    max-width: 400px;
+  }
+
+  .modal-overlay .fromr {
+    padding: 15px;
+  }
+
+  .modal-overlay .iniciarsesionModalRegistrar {
+    font-size: 1.4rem;
+    margin-top: 10px;
+    margin-bottom: 15px;
+  }
+
+  .modal-overlay .ingresarRegistrar {
+    height: 42px;
+    margin: 8px 0;
+  }
+
+  .modal-overlay .btnRegistarse, 
+  .modal-overlay .btnCerrar {
+    height: 42px;
+    margin-top: 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .modal-overlay .modal-content-register {
+    width: 92%;
+  }
+
+  .modal-overlay .fromr {
+    padding: 12px;
+  }
+
+  .modal-overlay .iniciarsesionModalRegistrar {
+    font-size: 1.3rem;
+  }
+
+  .modal-overlay .ingresarRegistrar {
+    height: 40px;
+    padding: 10px;
+  }
+
+  .modal-overlay .btnRegistarse, 
+  .modal-overlay .btnCerrar {
+    height: 40px;
+  }
+}
+
+.modal-overlay .error-message {
+  color: #e53935;
+  font-size: 0.8rem;
+  margin: 3px 0 8px 0;
+  text-align: left;
+  display: block;
+  width: 100%;
+}
+
+.modal-overlay .error-message:empty {
+  display: none;
+}

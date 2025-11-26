@@ -1,0 +1,136 @@
+/* Modal Base Styles */
+.modal-alert {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-card {
+  background-color: white;
+  border-radius: 8px;
+  width: 530px;
+  max-width: 90%;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Icon Styles */
+.modal-alert-text {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.modal-alert-text:before {
+  content: "!";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: white;
+  border: 3px solid #f8bb86;
+  color: #f8bb86;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0 auto 20px;
+}
+
+.modal-alert-text h2 {
+  font-size: 24px;
+  color: #595959;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Textarea Styles */
+.modal-textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px;
+  border: 1px solid #d9d9d9;
+  color: black;
+  background-color: white;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  resize: none;
+}
+
+.modal-textarea:focus {
+  outline: none;
+  border-color: #3085d6;
+  box-shadow: 0 0 0 3px rgba(48, 133, 214, 0.2);
+}
+
+/* Button Styles */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.button1-alert, .button2-alert {
+  padding: 10px 24px;
+  border-radius: 5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border: none;
+  font-size: 16px;
+}
+
+.button1-alert {
+  background-color: #3085d6;
+  color: white;
+}
+
+.button1-alert:hover {
+  background-color: #2778c4;
+}
+
+.button1-alert:disabled {
+  background-color: #aacaec;
+  cursor: not-allowed;
+}
+
+.button2-alert {
+  background-color: #dc3545;
+  color: white;
+}
+
+.button2-alert:hover {
+  background-color: #c82333;
+}
+
+
+/* Media queries para mejorar responsividad */
+@media (max-width: 480px) {
+  .modal-card {
+    width: 95%;
+    padding: 15px;
+  }
+  
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .button1-alert, .button2-alert {
+    width: 100%;
+    max-width: 200px;
+    margin-bottom: 8px;
+  }
+}
